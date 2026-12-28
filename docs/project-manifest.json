@@ -1,0 +1,35 @@
+{
+  "project": "mc-wow-base-mmorpg",
+  "version": "1.0.0",
+  "blockchain": {
+    "network": "Base Mainnet",
+    "chainId": 8453,
+    "testnet": "Base Sepolia",
+    "testnetChainId": 84532,
+    "standards": ["ERC-20", "ERC-2612", "ERC-721", "ERC-2981", "EIP-712", "EIP-4361", "ERC-1271"]
+  },
+  "gameDesign": {
+    "engine": "PaperMC 1.21.x (Java 21 / Kotlin)",
+    "maxLevel": 80,
+    "maxCharactersPerAccount": 4,
+    "races": ["HUMAN", "DWARF", "NIGHT_ELF", "GNOME", "ORC", "UNDEAD", "TAUREN", "TROLL", "BLOOD_ELF"],
+    "classes": ["WARRIOR", "PALADIN", "HUNTER", "MAGE", "PRIEST"],
+    "professionSkillCap": 450,
+    "maxPrimaryProfessions": 2,
+    "pvpModes": ["BATTLEGROUND_10V10", "BATTLEGROUND_15V15", "ARENA_2V2", "ARENA_3V3"]
+  },
+  "monorepoPackages": [
+    { "path": "shared", "stack": "TypeScript, Zod, EIP-712" },
+    { "path": "contracts", "stack": "Solidity 0.8.24, Foundry, OpenZeppelin v5" },
+    { "path": "bridge-api", "stack": "Node.js 22, Fastify, Viem, Ponder, PostgreSQL 16, Redis, KMS" },
+    { "path": "rpg-plugin", "stack": "Kotlin, Gradle, Paper API, PacketEvents, Cloud Commands, OkHttp" },
+    { "path": "web-portal", "stack": "Next.js, Wagmi, RainbowKit, Coinbase Smart Wallet" }
+  ],
+  "executionRoadmap": [
+    "shared",
+    "contracts",
+    "bridge-api",
+    "rpg-plugin",
+    "web-portal"
+  ]
+}
