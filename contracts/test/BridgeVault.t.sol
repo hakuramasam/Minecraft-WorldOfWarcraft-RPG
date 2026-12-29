@@ -108,7 +108,7 @@ contract BridgeVaultTest is Test {
 
         vault.pause();
 
-        vm.expectRevert();
+        vm.expectRevert(abi.encodeWithSignature("EnforcedPause()"));
         vault.withdrawGoldWithSig(mcUuid, characterId, recipient, 100 ether, nonce, deadline, sig);
     }
 
