@@ -25,7 +25,7 @@ export const positiveUint256Schema = uint256Schema.refine(
   'Value must be greater than zero'
 );
 
-export const chainIdSchema = z.number().int().positive();
+export const chainIdSchema = z.number().int().positive().refine(Number.isSafeInteger, 'Chain ID must be a safe integer');
 export const factionSchema = z.nativeEnum(Faction);
 export const raceSchema = z.nativeEnum(Race);
 export const classSchema = z.nativeEnum(Class);
