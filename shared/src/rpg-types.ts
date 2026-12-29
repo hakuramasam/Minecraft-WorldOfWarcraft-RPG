@@ -1,0 +1,46 @@
+export enum Faction {
+  ALLIANCE = 'ALLIANCE',
+  HORDE = 'HORDE'
+}
+
+export enum Race {
+  HUMAN = 'HUMAN',
+  DWARF = 'DWARF',
+  NIGHT_ELF = 'NIGHT_ELF',
+  GNOME = 'GNOME',
+  ORC = 'ORC',
+  UNDEAD = 'UNDEAD',
+  TAUREN = 'TAUREN',
+  TROLL = 'TROLL',
+  BLOOD_ELF = 'BLOOD_ELF'
+}
+
+export enum Class {
+  WARRIOR = 'WARRIOR',
+  PALADIN = 'PALADIN',
+  HUNTER = 'HUNTER',
+  MAGE = 'MAGE',
+  PRIEST = 'PRIEST',
+  ROGUE = 'ROGUE',
+  WARLOCK = 'WARLOCK',
+  DRUID = 'DRUID',
+  SHAMAN = 'SHAMAN'
+}
+
+export enum Profession {
+  MINING = 'MINING',
+  HERBALISM = 'HERBALISM',
+  SKINNING = 'SKINNING',
+  BLACKSMITHING = 'BLACKSMITHING',
+  ALCHEMY = 'ALCHEMY',
+  ENCHANTING = 'ENCHANTING',
+  TAILORING = 'TAILORING',
+  JEWELCRAFTING = 'JEWELCRAFTING'
+}
+
+export enum ResourceType {
+  RAGE = 'RAGE',
+  MANA = 'MANA',
+  FOCUS = 'FOCUS',
+  HOLY_POWER = 'HOLY_POWER'
+}
